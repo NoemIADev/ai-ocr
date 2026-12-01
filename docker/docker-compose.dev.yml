@@ -1,0 +1,15 @@
+services:
+  ai-ocr:
+    user: "${HOST_UID:?HOST_UID must be set}:${HOST_GID:?HOST_GID must be set}"
+    environment:
+      HOME: /tmp
+    volumes:
+      - ../src:/app/src
+      - ../app:/app/app
+      - ~/.aws:/tmp/.aws:ro
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: 5
+        compress: "true" 

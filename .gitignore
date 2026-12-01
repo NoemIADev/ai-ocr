@@ -1,0 +1,94 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+
+# OCR / AI artifacts
+*.pkl
+*.model
+uploads/
+outputs/
+
+# IDE
+/.claude/
+/.vscode/
+/.idea/
+*.iml
+
+# Benchmark output
+benchmarks/results/*.json
+
+# Local exports and archives
+/.public-export/
+*.7z
+*.zip
+*.tar
+*.tar.gz
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Credentials and local databases
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+*.db
+
+# OCR captures containing personal data (never publish)
+/app/demo/
+/tests/470_test_date_validation_cn.md
+/docs/worker_test_result.md
+
+# Organization-specific deployment configuration
+/.github/workflows/prex-cicd.yml
+/script/codedeploy.sh
+/appspec.yml

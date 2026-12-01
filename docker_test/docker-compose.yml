@@ -1,0 +1,21 @@
+name: ai-ocr-test-${USER}
+
+services:
+  worker-test:
+    container_name: ai-ocr-test-${USER}
+    build:
+      context: ..
+      dockerfile: docker_test/Dockerfile
+    env_file:
+      - ../.env
+    environment:
+      - USER=${USER}
+    volumes:
+      - ~/.aws:/root/.aws:ro
+      - ../benchmarks/results:/app/benchmarks/results
+    logging:
+      driver: awslogs
+      options:
+        awslogs-region: eu-west-3
+        awslogs-group: ai-ocr-test
+        awslogs-stream: docker-log

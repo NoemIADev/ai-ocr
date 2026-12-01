@@ -1,0 +1,936 @@
+{
+  "IDENTITY_CARD": {
+    "documentType": "IDENTITY_CARD",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "detectedDocumentType": null,
+      "idCardNumber": null,
+      "lastname": null,
+      "firstname": null,
+      "sex": null,
+      "birthday": null,
+      "placeOfBirth": null,
+      "heightCm": null,
+      "address": null,
+      "city": null,
+      "postcode": null,
+      "departmentCode": null,
+      "expiryDate": null,
+      "issueDate": null,
+      "validity": {
+        "referenceDate": null,
+        "effectiveExpiryDate": null,
+        "adultAtIssue": null,
+        "extensionApplied": null,
+        "rule": "UNDETERMINED",
+        "reason": ""
+      },
+      "maritalName": null,
+      "nationality": null,
+      "normalizedData": {
+        "lastname": null,
+        "firstname": null,
+        "placeOfBirth": null,
+        "address": null,
+        "city": null,
+        "maritalName": null,
+        "nationality": null
+      },
+      "mrz": {
+        "present": null,
+        "readable": null,
+        "rawLines": [],
+        "checkDigitsValid": null,
+        "visualDataConsistent": null
+      },
+      "detectedSides": [],
+      "images": [],
+      "documentModel": "UNKNOWN",
+      "authenticityStatus": "NOT_VERIFIED",
+      "additional_data": {}
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "front_back",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "validity",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "DRIVING_TEST_CERTIFICATE": {
+    "documentType": "DRIVING_TEST_CERTIFICATE",
+    "identificationStatus": "identified",
+    "data": {
+      "documentTitle": null,
+      "validityStartDate": null,
+      "holderLastName": null,
+      "holderFirstNames": null,
+      "nephNumber": null,
+      "examResult": null,
+      "examDate": null,
+      "licenceCategory": null,
+      "examinerCode": null,
+      "restrictionCodes": null
+    },
+    "observations": [],
+    "confidence": null,
+    "visualChecks": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "PASSPORT": {
+    "documentType": "PASSPORT",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "idCardNumber": null,
+      "lastname": null,
+      "firstname": null,
+      "sex": null,
+      "birthday": null,
+      "placeOfBirth": null,
+      "heightCm": null,
+      "eyeColor": null,
+      "address": null,
+      "city": null,
+      "postcode": null,
+      "departmentCode": null,
+      "expiryDate": null,
+      "issueDate": null,
+      "maritalName": null,
+      "nationality": null,
+      "issuingCountry": null,
+      "issuingAuthority": null,
+      "documentCode": null,
+      "normalizedData": {
+        "lastname": null,
+        "firstname": null,
+        "placeOfBirth": null,
+        "eyeColor": null,
+        "address": null,
+        "city": null,
+        "maritalName": null,
+        "nationality": null,
+        "issuingCountry": null,
+        "issuingAuthority": null,
+        "documentCode": null
+      },
+      "mrz": {
+        "present": true,
+        "readable": true,
+        "format": "TD3",
+        "rawLines": [],
+        "checkDigitsValid": null,
+        "visualDataConsistent": null,
+        "issuingStateConsistent": null
+      },
+      "detectedPages": [
+        "IDENTITY_PAGE"
+      ],
+      "images": [
+        {
+          "index": 0,
+          "page": "IDENTITY_PAGE",
+          "usable": true,
+          "fullIdentityPageVisible": true,
+          "cropped": false,
+          "blurDetected": false,
+          "tooDark": false,
+          "blockingGlare": false,
+          "importantAreaOccluded": false
+        }
+      ],
+      "documentModel": "FRENCH_BIOMETRIC_ORDINARY"
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "À vérifier sur le document.",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "À vérifier sur le document.",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "À vérifier sur le document.",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "À vérifier sur le document. À vérifier sur le document."
+  },
+  "RESIDENCE_PERMIT": {
+    "documentType": "RESIDENCE_PERMIT",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "detectedDocumentType": null,
+      "idCardNumber": null,
+      "agdrefNumber": null,
+      "lastname": null,
+      "firstname": null,
+      "sex": null,
+      "birthday": null,
+      "placeOfBirth": null,
+      "heightCm": null,
+      "address": null,
+      "city": null,
+      "postcode": null,
+      "departmentCode": null,
+      "expiryDate": null,
+      "validFrom": null,
+      "issueDate": null,
+      "placeOfIssue": null,
+      "maritalName": null,
+      "nationality": null,
+      "issuingCountry": null,
+      "issuingAuthority": null,
+      "permitType": null,
+      "validityMention": null,
+      "workAuthorization": null,
+      "remarks": [],
+      "normalizedData": {
+        "lastname": null,
+        "firstname": null,
+        "placeOfBirth": null,
+        "address": null,
+        "city": null,
+        "maritalName": null,
+        "nationality": null,
+        "issuingCountry": null,
+        "issuingAuthority": null,
+        "placeOfIssue": null,
+        "permitType": null,
+        "validityMention": null,
+        "workAuthorization": null
+      },
+      "mrz": {
+        "present": null,
+        "readable": null,
+        "format": null,
+        "rawLines": [],
+        "checkDigitsValid": null,
+        "visualDataConsistent": null
+      },
+      "detectedSides": [],
+      "images": [],
+      "documentModel": "UNKNOWN",
+      "authenticityStatus": "NOT_VERIFIED",
+      "additional_data": {}
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "VEHICLE_REGISTRATION": {
+    "documentType": "VEHICLE_REGISTRATION",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "detectedDocumentType": null,
+      "registration_number": null,
+      "registration_format": null,
+      "first_registration_date": null,
+      "vin": null,
+      "holder": {
+        "firstname": null,
+        "lastname": null,
+        "company_name": null
+      },
+      "co_holder": null,
+      "address": null,
+      "postcode": null,
+      "city": null,
+      "brand": null,
+      "commercial_name": null,
+      "type_variant_version": null,
+      "national_category": null,
+      "body_type": null,
+      "energy": null,
+      "administrative_power": null,
+      "seats": null,
+      "formula_number": null,
+      "formula_year": null,
+      "issue_date": null,
+      "crossed_out": null,
+      "seller_signature_present": null,
+      "sale_date": null,
+      "sale_mention": null,
+      "additional_data": {}
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "PROOF_OF_ADDRESS": {
+    "documentType": "PROOF_OF_ADDRESS",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "document_type": "UNKNOWN",
+      "issuer": null,
+      "firstname": null,
+      "lastname": null,
+      "address": null,
+      "issue_date": null,
+      "additional_data": {
+        "selected_page": null,
+        "document_title": null,
+        "holder_type": "UNKNOWN",
+        "company_name": null,
+        "address_role": "UNKNOWN",
+        "reference_date_type": "UNKNOWN",
+        "classification": {
+          "status": "UNKNOWN",
+          "address_proof_category": "UNKNOWN"
+        }
+      }
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "accepted_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "age",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "CERFA_REGISTRATION": {
+    "documentType": "CERFA_REGISTRATION",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "vehicle": {
+        "registration_number": null
+      },
+      "primary_holder": {
+        "sex": null,
+        "firstname": null,
+        "lastname": null,
+        "usage_name": null,
+        "birth_date": null,
+        "birth_place": null,
+        "company_name": null,
+        "siret": null,
+        "address": null,
+        "postcode": null,
+        "city": null,
+        "country": null
+      },
+      "co_holder": {
+        "present": false,
+        "firstname": null,
+        "lastname": null,
+        "usage_name": null
+      },
+      "validation": {}
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "registration_number",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "holder_section",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "holder_signature",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "CERFA_MANDATE": {
+    "documentType": "CERFA_MANDATE",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "mandant": {
+        "firstname": null
+      },
+      "mandataire": {},
+      "vehicle": {},
+      "validation": {}
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "mandant_identity",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "mandant_address",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "mandataire",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "vehicle_identifier",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "mandate_date",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "holder_signature",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "circulation_checkbox",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "TECHNICAL_INSPECTION": {
+    "documentType": "TECHNICAL_INSPECTION",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "detectedDocumentType": null,
+      "registrationNumber": null,
+      "vin": null,
+      "inspectionDate": null,
+      "initialInspectionDate": null,
+      "counterVisitDeadline": null,
+      "resultCode": "UNKNOWN",
+      "additional_data": {
+        "brand": null,
+        "model": null,
+        "vehicleCategory": null,
+        "mileage": null,
+        "reportNumber": null,
+        "inspectionCenter": null,
+        "inspectionType": null,
+        "isCounterVisit": null,
+        "datesConsistent": null,
+        "documentComplete": null,
+        "authenticityStatus": "NOT_VERIFIED",
+        "minorDefects": [],
+        "majorDefects": [],
+        "criticalDefects": []
+      }
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "HOSTING_CERTIFICATE": {
+    "documentType": "HOSTING_CERTIFICATE",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "host": {},
+      "guest": {}
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "hosting_word",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "host_identity",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "guest_identity",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "hosting_address",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "host_signature",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "document_date",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "FAMILY_RECORD_BOOK": {
+    "documentType": "FAMILY_RECORD_BOOK",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "detectedDocumentType": null,
+      "country": null,
+      "issuingAuthority": null,
+      "issueDate": null,
+      "detectedSections": [],
+      "spousesOrParents": [],
+      "children": [],
+      "marriages": [],
+      "events": [],
+      "pages": [],
+      "additional_data": {}
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "FFVE_CERTIFICATE": {
+    "documentType": "FFVE_CERTIFICATE",
+    "identification": {
+      "status": "identified",
+      "detectedDocument": "Attestation FFVE",
+      "identityConfidence": 0.9,
+      "evidence": {
+        "ffveLogo": "absent",
+        "attestationTitle": "absent",
+        "presidentSignatureBox": "absent",
+        "presidentSignature": "absent",
+        "signatureStampBox": "absent",
+        "signatureInStampBox": "absent",
+        "stampInBox": "absent"
+      }
+    },
+    "data": {
+      "fields": [],
+      "fullTextByPage": [
+        {
+          "page": 1,
+          "text": "Texte lisible"
+        }
+      ]
+    },
+    "extractionConfidence": 0.8,
+    "readingIssues": [],
+    "summary": "Lecture de l’attestation FFVE effectuée."
+  },
+  "DRIVING_LICENCE": {
+    "documentType": "DRIVING_LICENCE",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.0,
+    "data": {
+      "detectedDocumentType": null,
+      "idCardNumber": null,
+      "lastname": null,
+      "firstname": null,
+      "sex": null,
+      "birthday": null,
+      "placeOfBirth": null,
+      "heightCm": null,
+      "address": null,
+      "city": null,
+      "postcode": null,
+      "departmentCode": null,
+      "expiryDate": null,
+      "issueDate": null,
+      "validity": {
+        "referenceDate": null,
+        "effectiveExpiryDate": null,
+        "adultAtIssue": null,
+        "extensionApplied": null,
+        "rule": "UNDETERMINED",
+        "reason": ""
+      },
+      "maritalName": null,
+      "nationality": null,
+      "normalizedData": {
+        "lastname": null,
+        "firstname": null,
+        "placeOfBirth": null,
+        "address": null,
+        "city": null,
+        "maritalName": null,
+        "nationality": null
+      },
+      "mrz": {
+        "present": null,
+        "readable": null,
+        "rawLines": [],
+        "checkDigitsValid": null,
+        "visualDataConsistent": null
+      },
+      "detectedSides": [],
+      "images": [],
+      "documentModel": "UNKNOWN",
+      "authenticityStatus": "NOT_VERIFIED",
+      "additional_data": {}
+    },
+    "checks": [
+      {
+        "code": "document_type",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "readability",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "completeness",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "front_back",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      },
+      {
+        "code": "validity",
+        "status": "MANUAL_REVIEW_REQUIRED",
+        "reason": "",
+        "evidence": "",
+        "pages": []
+      }
+    ],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "CERFA_TRANSFER": {
+    "documentType": "CERFA_TRANSFER",
+    "status": "MANUAL_REVIEW_REQUIRED",
+    "confidence": 0.91,
+    "data": {
+      "vehicle": {},
+      "seller": {},
+      "buyer": {}
+    },
+    "checks": [],
+    "warnings": [],
+    "summary": "Les informations du document ont été extraites pour vérification."
+  },
+  "VEHICLE_INSURANCE": {
+    "documentType": "VEHICLE_INSURANCE",
+    "status": "COMPLIANT",
+    "confidence": 0.9,
+    "checks": [],
+    "warnings": [],
+    "anomalies": [],
+    "uncertainties": [],
+    "data": {
+      "isVehicleInsurance": true,
+      "documentTitle": "Mémo assurance",
+      "documentSubtype": "memo",
+      "insurer": {
+        "name": "Assureur"
+      },
+      "contractNumber": null,
+      "persons": [
+        {
+          "role": "assuré",
+          "fullName": "Autre personne",
+          "address": null,
+          "page": 1
+        }
+      ],
+      "issueDate": {
+        "raw": null,
+        "normalized": null
+      },
+      "additionalFields": [],
+      "vehicles": [
+        {
+          "registrationPlateRaw": "AA-123-BB",
+          "registrationPlateNormalized": "AA123BB",
+          "vin": null,
+          "brand": null,
+          "model": null,
+          "vehicleType": null,
+          "page": 2,
+          "coverageStartDate": {
+            "raw": "01/01/2020",
+            "normalized": "2020-01-01"
+          },
+          "coverageEndDate": {
+            "raw": null,
+            "normalized": null
+          }
+        }
+      ]
+    },
+    "summary": "Les informations du document ont été extraites pour vérification."
+  }
+}

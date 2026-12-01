@@ -1,0 +1,23 @@
+name: ai-ocr-${USER}
+
+services:
+  ai-ocr:
+    container_name: ai-ocr-${USER}
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      # PORT is loaded from the selected environment file by docker/docker-up.sh.
+      - "127.0.0.1:${PORT:?PORT must be set in the selected environment file}:8100"
+    env_file:
+      - ../.env
+    environment:
+      - USER=${USER}
+    volumes:
+      - ~/.aws:/root/.aws:ro
+    logging:
+      driver: awslogs
+      options:
+        awslogs-region: eu-west-3
+        awslogs-group: ai-ocr-prod
+        awslogs-stream: docker-log
